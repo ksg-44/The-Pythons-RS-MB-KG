@@ -1,5 +1,6 @@
 ### Code for ConRR Team Activity ###
 
+# Script to directly answer activity questions; figures and explanations in other documents
 
 # Q1
 
