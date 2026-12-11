@@ -19,7 +19,9 @@ This included age, gender, previous physical health problems, previous mental he
 
 
 ## Results 
-The effect of physical health on belief had an odds ratio of 0.56, after accounting for age, mental health, gender. 
+The effect of physical health on belief had an odds ratio of 0.56 (95% CI, 0.22 to 1.28), after accounting for age, mental health, gender. 
+
+For mental health, the odds ratio was (OR 0.44; 95% CI, 0.23 to 0.80).
 
 
 There were 76/443 individuals with physical health problems in the combined dataset.
