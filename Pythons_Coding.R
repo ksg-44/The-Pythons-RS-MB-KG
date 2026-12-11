@@ -77,6 +77,7 @@ df_merged$Gender <- recode_values(df_merged$Belief, "No response" ~ NA, "PNTS" ~
 # Drops NAs, cuts half of observations
 df_analysis <- drop_na(df_merged)
 
+
 # Check again
 
 unique(df_merged$PH)
@@ -84,13 +85,12 @@ unique(df_merged$MH)
 unique(df_merged$Belief)
 unique(df_merged$Gender)
 
+
+# Q1 Log REG
 log_reg <- glm(Belief ~ PH + MH + Age + Gender, df_analysis, family = binomial)
 summary(log_reg)
-# Q3
+exp(log_reg$coefficients)
 
-
-
-# Q4
 
 
 
