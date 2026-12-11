@@ -49,7 +49,6 @@ SE_df$PH <- recode(SE_df$PH, NO = "N", YES = "Y")
 SE_ready <- SE_df[, c(1:3, 5, 7:8) ]
 
 
-P_df <- reorder(P_df)
 P_ready <- P_df[, c("Age", "PH", "MH", "Belief", "Gender", "Region") ]
 
 A_ready <- A_df[, c("Age", "PH", "MH", "Belief", "Gender", "Region") ]
@@ -69,7 +68,10 @@ unique(df_merged$PH)
 unique(df_merged$MH)
 unique(df_merged$Belief)
 unique(df_merged$Gender)
-df_merged$PH <- recode(df_merged$PH, N = 0, Y = 1, No = 0, Yes = 1, No response = )
+df_merged$PH <- recode(df_merged$PH, N = 0, Y = 1, No = 0, Yes = 1, No response = NA, Yes - Often = 1, No = 0, Yes - Sometimes = 1)
+df_merged$MH <- recode(df_merged$MH, N = 0, Y = 1)
+df_merged$Belief <- recode(df_merged$Belief, N = 0, Y = 1)
+df_merged$Gender <- recode(df_merged$Belief, No response = NA, )
 
 
 
