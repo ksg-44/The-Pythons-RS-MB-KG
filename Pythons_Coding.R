@@ -89,6 +89,7 @@ unique(df_merged$Gender)
 # Q1 Log REG
 log_reg <- glm(Belief ~ PH + MH + Age + Gender, df_analysis, family = binomial)
 summary(log_reg)
+exp(confint(log_reg))
 exp(log_reg$coefficients)
 
 
