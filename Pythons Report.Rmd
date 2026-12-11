@@ -1,0 +1,25 @@
+---
+title: "Report"
+author: "Kieran Gill"
+date: "2026-12-11"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Introduction 
+```{r intro}
+summary(cars)
+```
+
+## Methods 
+
+You can also embed plots, for example:
+
+```{r method, echo=FALSE}
+
+```
+
+##Results 
