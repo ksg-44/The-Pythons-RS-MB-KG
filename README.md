@@ -15,4 +15,4 @@ that were not included in our team data. This included: "Smoker", "SES5"
 4. we then harmonized all the colnames and the variables in the cols to be in the same
 format in all the data frames
 5. Then we merged the dataframes together
-6. 
+6. Then we ran the logistic regression and the summary stats to answer Q2
