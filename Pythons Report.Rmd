@@ -1,6 +1,6 @@
 ---
 title: "Report"
-author: "Kieran Gill"
+author: "Team Pythons"
 date: "2026-12-11"
 output: html_document
 ---
@@ -10,11 +10,12 @@ knitr::opts_chunk$set(echo = TRUE)
 ```
 
 ## Introduction 
-```{r intro}
-summary(cars)
-```
+
 
 ## Methods 
+We combined four datasets, and harmonised the dataset. We retained columns that were common to each dataset. 
+This included age, gender, previous physical health problems, previous mental health problems, and belief. 
+For this logistic regression we 
 
 You can also embed plots, for example:
 
@@ -22,4 +23,10 @@ You can also embed plots, for example:
 
 ```
 
-##Results 
+## Results 
+
+## Discussion 
+One limitation of this analysis is that we performed complete-case analysis. This
+relies on the assumption that the data is missing completely at random, which is probably 
+unlikely. We lost a substantial proportion of the data by doing this. 
+
