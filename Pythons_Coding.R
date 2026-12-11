@@ -12,6 +12,14 @@ library(openxlsx)
 # Import team data
 TEAM_DATA <- read.xlsx("Team Dataset.xlsx")
 
+# Glance at dataset
+head(TEAM_DATA)
+summary(TEAM_DATA)
+
+# Check unique values within columns of interest
+unique(TEAM_DATA$Current.Mental.Health)
+unique(TEAM_DATA$Physical.Health.Problems.Currently)
+unique(TEAM_DATA$Gender)
 
 # Q1
 
