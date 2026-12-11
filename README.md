@@ -8,15 +8,5 @@ The Pythons Report.RMD is the main report.
 
 Please refer to this README.md for instructions of the analysis steps we conducted.
 
-
-# Manu's section -----
-
-
-
-
-#Kiearan's section -----
-
-
-
-
-#Rory's section -----
+1. First we imported the data using read.xlsx 
+2. We then inspected the dataset and ensuring harmonisation of the key variables. 
