@@ -4,8 +4,16 @@
 
 # Import and preprocessing
 
-# Q1
+# Install packages for use
+install.packages("openxlsx")
+# Library for xlsx import
+library(openxlsx)
 
+# Import team data
+TEAM_DATA <- read.xlsx("Team Dataset.xlsx")
+
+
+# Q1
 
 
 
